@@ -401,6 +401,16 @@
       ],
       "image": "checklists/a300-a310-fedex-68d86bd1.webp",
       "default": false
+    },
+    {
+      "id": "a320-edelweiss-air",
+      "family": "a320",
+      "label": "Edelweiss Air",
+      "airlines": [
+        "EDW"
+      ],
+      "image": "checklists/a320-edelweiss-air-0cb45e75.webp",
+      "default": false
     }
   ]
 }
