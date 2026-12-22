@@ -411,6 +411,16 @@
       ],
       "image": "checklists/a320-edelweiss-air-0cb45e75.webp",
       "default": false
+    },
+    {
+      "id": "a320-air-corsica",
+      "family": "a320",
+      "label": "Air Corsica",
+      "airlines": [
+        "CCM"
+      ],
+      "image": "checklists/a320-air-corsica-ec36860a.webp",
+      "default": false
     }
   ]
 }
